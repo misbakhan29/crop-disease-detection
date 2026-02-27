@@ -1,0 +1,9 @@
+streamlit
+tensorflow
+Pillow
+numpy
+requests
+matplotlib
+pandas
+fpdf2
+gtts
